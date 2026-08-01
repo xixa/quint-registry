@@ -1,0 +1,17 @@
+---
+name: Release
+on:
+  push:
+    branches: [main]
+jobs:
+  release:
+    name: Release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      # Pinned to a commit SHA rather than the `v1` ref. `v1` is a mutable
+      # branch, and this job runs with `contents: write` on this repository,
+      # so an unpinned reference would let anyone who can move that branch
+      # write here. Update deliberately after reviewing upstream changes.
+      - uses: mason-org/actions/registry-release@35f91456381f8b928ad3cbba7dcf6df90e3d814f # v1
