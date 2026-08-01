@@ -1,0 +1,13 @@
+---
+name: quint-language-server
+description: Language Server for the Quint specification language.
+homepage: https://github.com/informalsystems/quint
+licenses: [Apache-2.0]
+languages: [Quint]
+categories: [LSP]
+
+source:
+  id: pkg:npm/%40informalsystems/quint-language-server@0.19.0
+
+bin:
+  quint-language-server: npm:quint-language-server

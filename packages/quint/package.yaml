@@ -1,0 +1,13 @@
+---
+name: quint
+description: Executable specification language for distributed systems.
+homepage: https://github.com/informalsystems/quint
+licenses: [Apache-2.0]
+languages: [Quint]
+categories: [Compiler]
+
+source:
+  id: pkg:npm/%40informalsystems/quint@0.32.0
+
+bin:
+  quint: npm:quint
